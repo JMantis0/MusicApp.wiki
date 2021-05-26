@@ -1,5 +1,3 @@
-# User Controller
-***
 Handles all requests for a user, in particular logging in and updating user information. User controller contains the following methods:
 
 >### public ResponseEntity<User> logIn(@RequestBody User request) 
