@@ -5,11 +5,15 @@ Makes users, makes playlists for users. Uses Deezer
 * Spring Boot
 * Spring Web
 * JUnit
+* Lombok
+* Mockito
 * Gradle
 * Java 1.8
-* front end stuff
+* ReactJS and Redux
+* Typescript
+* REST
 ## Features
-* Creates users and lets them log in
+* Users may create an account and start browsing music via the Deezer API. Users can also create playlists, add songs to a playlists, delete songs from a playlist and delete playlists.
 ## Getting Started
 ## Usage
 ## Licensing
