@@ -1,5 +1,4 @@
-## UserService
-> A service for handling all user services. Contains:
+A service for handling all user services. Contains:
 > ### public User logIn(User user)
 > > Takes a user and attempts to find the user in the database by searching for username and password. 
 > > Returns the user if they exist, null if they do not.
