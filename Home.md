@@ -2,13 +2,15 @@
 ## Description
 Makes users, makes playlists for users. Uses Deezer
 ## Technologies
+### Server
+* Java 1.8
 * Spring Boot
 * Spring Web
 * JUnit
 * Lombok
 * Mockito
 * Gradle
-* Java 1.8
+* SLF4J
 * ReactJS and Redux
 * Typescript
 * REST
