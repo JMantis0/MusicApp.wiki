@@ -11,6 +11,7 @@ Makes users, makes playlists for users. Uses Deezer
 * Mockito
 * Gradle
 * SLF4J
+### Client
 * ReactJS and Redux
 * Typescript
 * REST
